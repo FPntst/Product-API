@@ -1,0 +1,6 @@
+@ApiRestfull_HostAddress = http://localhost:5036
+
+GET {{ApiRestfull_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
